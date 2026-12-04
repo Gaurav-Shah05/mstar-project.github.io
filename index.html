@@ -6,13 +6,18 @@
 <title>M* (M-star): A Modular, Extensible, Serving System for Multimodal Models</title>
 <meta name="google-site-verification" content="Ym7WaMQx-4UrRha-HpIzbS3jEtvssnB0jWCc_DR_ZJc" />
 <meta name="description" content="M* (M-star) is a universal serving system for composite, any-to-any multimodal models. Models are dataflow graphs; requests are Walks. One runtime serves image, audio, video, and robot-action models at or above the performance of specialized engines." />
-<link rel="canonical" href="https://mstar.stanford.edu/" />
+<link rel="canonical" href="https://m-star.org/" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/assets/icons/favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
 <meta property="og:title" content="M*: One Serving System for Any-to-Any Multimodal Models" />
 <meta property="og:description" content="Composite models broke the single-loop assumption behind LLM serving. The Walk Graph fixes it." />
 <meta property="og:type" content="article" />
-<meta property="og:url" content="https://mstar.stanford.edu/" />
-<meta property="og:image" content="https://mstar.stanford.edu/assets/img/fig_system.png" />
-<meta name="twitter:image" content="https://mstar.stanford.edu/assets/img/fig_system.png" />
+<meta property="og:url" content="https://m-star.org/" />
+<meta property="og:image" content="https://m-star.org/assets/img/fig_system.png" />
+<meta name="twitter:image" content="https://m-star.org/assets/img/fig_system.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <!-- set theme ASAP to avoid flash; enable progressive-enhancement reveal -->
 <script>
@@ -39,7 +44,7 @@
 <!-- ===================== top bar ===================== -->
 <header class="topbar">
   <div class="wrap">
-    <span class="brand">M<span class="star">&#42;</span></span>
+    <span class="brand"><img class="logo logo-light" src="assets/img/mstar-logo-primary.svg" alt="M*" width="88" height="30" /><img class="logo logo-dark" src="assets/img/mstar-logo-reversed.svg" alt="M*" width="88" height="30" /></span>
     <nav class="topnav">
       <a class="nav-hide" href="#idea">The idea</a>
       <a class="nav-hide" href="#unlocks">What it unlocks</a>
@@ -73,7 +78,7 @@
         <div class="btnrow">
           <a class="btn btn-primary" href="https://arxiv.org/abs/2606.12688">Read the paper <span class="tag">arXiv</span></a>
           <a class="btn btn-ghost" href="https://github.com/mstar-project/mstar">Code <span class="tag">GitHub</span></a>
-          <a class="btn btn-ghost" href="/mstar/">Docs <span class="tag">guide</span></a>
+          <a class="btn btn-ghost" href="https://docs.m-star.org/">Docs <span class="tag">guide</span></a>
         </div>
       </div>
       <div class="diagram" aria-label="Animated walk-graph diagram">
@@ -227,7 +232,7 @@
         <span class="kw">return</span> <span class="str">"image_gen"</span>                  <span class="cmt">#   image_gen_cfg when CFG is configured</span>
     <span class="kw">return</span> <span class="str">"decode"</span>                         <span class="cmt"># otherwise, autoregressive text</span></pre>
     <p>Next we'll see how the model author defines the BAGEL graph. If you would rather run it first, go to
-      the <a href="/mstar/quickstart.html">quickstart</a>.</p>
+      the <a href="https://docs.m-star.org/quickstart">quickstart</a>.</p>
 
     <p><strong>Start with one node.</strong> A node names its inputs and declares where each output goes.
       BAGEL's <code>vae_decoder</code> takes denoised latents and emits an image to the client:</p>
@@ -691,7 +696,7 @@ image_gen_cfg = <span class="fn">Sequential</span>([
   <div class="wrap narrow reveal">
     <h2>Get the code</h2>
     <p><strong>Try it:</strong> <code>pip install mstar-ai</code>, point it at a model with a placement config, and serve in one
-      command (see the <a href="/mstar/quickstart.html">quickstart</a>). The import package and the CLI are called
+      command (see the <a href="https://docs.m-star.org/quickstart">quickstart</a>). The import package and the CLI are called
       <code>mstar</code>. We'd love your feedback: open a
       <a href="https://github.com/mstar-project/mstar/issues">GitHub issue</a>, or email
       <a href="mailto:atindra@cs.stanford.edu">atindra@cs.stanford.edu</a>. If there's a model you'd like to
@@ -702,7 +707,7 @@ image_gen_cfg = <span class="fn">Sequential</span>([
       <a class="btn btn-primary" href="https://arxiv.org/abs/2606.12688">Read the paper <span class="tag">arXiv</span></a>
       <a class="btn btn-ghost" href="https://github.com/mstar-project/mstar">Code <span class="tag">GitHub</span></a>
       <a class="btn btn-ghost" href="https://pypi.org/project/mstar-ai/">Install <span class="tag">PyPI</span></a>
-      <a class="btn btn-ghost" href="/mstar/">Docs <span class="tag">guide</span></a>
+      <a class="btn btn-ghost" href="https://docs.m-star.org/">Docs <span class="tag">guide</span></a>
     </div>
 
     <h3>Cite</h3>
@@ -725,14 +730,14 @@ image_gen_cfg = <span class="fn">Sequential</span>([
 <footer class="foot">
   <div class="wrap">
     <div class="small">
-      <span class="brand">M<span class="star">&#42;</span></span> &mdash; a universal serving system for
+      <span class="brand"><img class="logo logo-light" src="assets/img/mstar-logo-primary.svg" alt="M*" width="88" height="30" /><img class="logo logo-dark" src="assets/img/mstar-logo-reversed.svg" alt="M*" width="88" height="30" /></span> &mdash; a universal serving system for
       composite multimodal models. A collaboration between Stanford University and the University of
       Washington.<br />Correspondence: <a href="mailto:atindra@cs.stanford.edu">atindra@cs.stanford.edu</a>
     </div>
     <div class="small">
       <a href="https://arxiv.org/abs/2606.12688">Paper</a> &nbsp;·&nbsp;
       <a href="https://github.com/mstar-project/mstar">Code</a> &nbsp;·&nbsp;
-      <a href="/mstar/">Docs</a> &nbsp;·&nbsp;
+      <a href="https://docs.m-star.org/">Docs</a> &nbsp;·&nbsp;
       <a href="#idea">Top</a>
     </div>
   </div>

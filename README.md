@@ -4,7 +4,7 @@ Source for the public landing page and blog post for **M\*** ("M-star"), a unive
 composite, any-to-any multimodal models.
 
 > **M\*: A Modular, Extensible, Serving System for Multimodal Models**
-> [Paper](https://arxiv.org/abs/2606.12688) · [Code](https://github.com/mstar-project/mstar) · [Docs](https://mstar.stanford.edu/mstar/)
+> [Paper](https://arxiv.org/abs/2606.12688) · [Code](https://github.com/mstar-project/mstar) · [Docs](https://docs.m-star.org/)
 
 This is a **self-contained static site**: no build step, no dependencies. Open `index.html` in a browser,
 or serve the folder:
@@ -22,6 +22,7 @@ python3 -m http.server 8080   # → http://localhost:8080
 | `assets/css/` | Design system (`base.css`) + the two themes (`theme-minimal.css`, `theme-bold.css`). |
 | `assets/js/` | Theme switcher + lightweight diagram animations (no external dependencies). |
 | `assets/img/` | Figures: concept diagrams, result charts, and sample outputs. |
+| `assets/icons/`, `favicon.ico`, `site.webmanifest` | Favicons and home-screen icons.|
 
 ## Editing the post
 

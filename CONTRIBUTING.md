@@ -1,6 +1,6 @@
 # Contributing to the M\* site
 
-Thanks for helping improve the M\* post! This is a small static site; here's how we collaborate so edits
+Thanks for helping improve the M\* site! This is a small static site; here's how we collaborate so edits
 flow cleanly to the published page.
 
 ## Where the content lives
@@ -12,7 +12,7 @@ flow cleanly to the published page.
 
 ## How we edit (Google Docs → repo)
 
-For rounds of co-author / PI feedback we use a shared **Google Doc**, so everyone can edit and comment
+For rounds of feedback we use a shared **Google Doc**, so everyone can edit and comment
 without touching git or HTML:
 
 1. The working draft is the Google Doc: **[add link here]**. It holds the post's prose, kept in sync with
@@ -48,4 +48,4 @@ Use the in-page **Minimal / Bold** toggle to check both themes.
 
 ## Questions / larger changes
 
-Open an issue or contact **<atindra@cs.stanford.edu>**.
+Open an issue or contact **<info@m-star.org>**.
