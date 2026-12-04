@@ -22,6 +22,7 @@ python3 -m http.server 8080   # → http://localhost:8080
 | `assets/css/` | Design system (`base.css`) + the two themes (`theme-minimal.css`, `theme-bold.css`). |
 | `assets/js/` | Theme switcher + lightweight diagram animations (no external dependencies). |
 | `assets/img/` | Figures: concept diagrams, result charts, and sample outputs. |
+| `assets/icons/`, `favicon.ico`, `site.webmanifest` | Favicons and home-screen icons.|
 
 ## Editing the post
 
