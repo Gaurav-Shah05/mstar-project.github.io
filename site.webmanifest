@@ -1,6 +1,6 @@
 {
-  "name": "Mstar",
-  "short_name": "Mstar",
+  "name": "M-star",
+  "short_name": "M-star",
   "icons": [
     { "src": "/assets/icons/android-chrome-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/assets/icons/android-chrome-512.png", "sizes": "512x512", "type": "image/png" }
