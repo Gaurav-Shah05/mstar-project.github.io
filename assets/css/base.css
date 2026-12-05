@@ -38,6 +38,7 @@ p { margin: 0 0 1.1em; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 strong { color: var(--heading); font-weight: 700; }
+.tm { font-size: .45em; vertical-align: super; line-height: 0; font-weight: 600; margin-left: .05em; }
 .eyebrow { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; color: var(--accent); margin: 0 0 .6em; }
 .lead { font-size: 1.22rem; color: var(--muted); }
 .muted { color: var(--muted); }

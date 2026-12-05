@@ -1,4 +1,4 @@
-# M\* — project website & blog
+# M\*™ — project website & blog
 
 Source for the public landing page and blog post for **M\*** ("M-star"), a universal serving system for
 composite, any-to-any multimodal models.
