@@ -6,8 +6,9 @@ flow cleanly to the published page.
 ## Where the content lives
 
 - **`blog.md`** is the single source of truth for the post's **text** and figure placement.
-- **`index.html`** is the styled, animated rendering of that same content (two themes + interactive
-  diagrams). It mirrors `blog.md`.
+- **`blog/introducing-m-star/index.html`** is the styled, animated rendering of that same content (two
+  themes + interactive diagrams). It mirrors `blog.md`.
+- **`index.html`** is the home page; `blog/`, `models/` and `community/` hold the other tabs.
 - Figures live in `assets/img/`; styles in `assets/css/`; the small animation scripts in `assets/js/`.
 
 ## How we edit (Google Docs → repo)
@@ -18,13 +19,13 @@ without touching git or HTML:
 1. The working draft is the Google Doc: **[add link here]**. It holds the post's prose, kept in sync with
    `blog.md`.
 2. Co-authors edit in **Suggesting mode** and leave **comments**.
-3. A maintainer accepts the edits and **ports the final prose back into `blog.md`, then into `index.html`**
+3. A maintainer accepts the edits and **ports the final prose back into `blog.md`, then into the post page**
    (the two mirror each other, so this is a quick, mechanical step) and commits.
 4. Figures / numbers: drop replacements into `assets/img/` (keep the same filenames); the figure list is in
-   `blog.md` / `index.html`.
+   `blog.md` / the post page.
 
 Prefer to work in the repo directly? Small wording fixes can be made straight in `blog.md` (and the matching
-line in `index.html`) via a pull request.
+line in the post page) via a pull request.
 
 ## Preview locally
 
