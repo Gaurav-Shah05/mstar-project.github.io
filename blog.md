@@ -12,11 +12,11 @@ lower RTF than both on the Qwen3-Omni TTS workload.*
 > `assets/img/` and fix the relative paths to match your CMS, and add a `rel="canonical"` link back to the
 > M\* website.
 
-*Atindra Jha, Naomi Sagan, Keisuke Kamahori, Xikai (Noah) Meng, Rohan Sanda, Luke Zettlemoyer, Olivia Hsu, Jure Leskovec, Baris Kasikci, Stephanie Wang*
+*Atindra Jha, Naomi Sagan, Keisuke Kamahori, Irmak Sivgin, Rohan Sanda, Steven Gao, Mark Horowitz, Luke Zettlemoyer, Olivia Hsu, Jure Leskovec, Baris Kasikci, Stephanie Wang*
 
 *Stanford University · University of Washington · Carnegie Mellon University*
 
-*[atindra@cs.stanford.edu](mailto:atindra@cs.stanford.edu)*
+*[info@m-star.org](mailto:info@m-star.org)*
 
 *June 2026*
 
@@ -422,7 +422,7 @@ native rollout.
 
 ## Coming soon
 
-- **More models, coming soon:** more omni models (Ming-flash-omni-2.0, Qwen2.5-Omni), world models (Cosmos 3), and more VLAs — among others. Want a model supported? [Get in touch](mailto:atindra@cs.stanford.edu) or [open a GitHub issue](https://github.com/mstar-project/mstar/issues).
+- **More models, coming soon:** more omni models (Ming-flash-omni-2.0, Qwen2.5-Omni), world models (Cosmos 3), and more VLAs — among others. Want a model supported? [Get in touch](mailto:info@m-star.org) or [open a GitHub issue](https://github.com/mstar-project/mstar/issues).
 - **More parallelism, everywhere:** tensor-parallel sharding is live and rolling out across model families; sequence/context and DiT-specific parallelism are coming soon.
 - **Unified engine plugins:** converging the AR, encoder/decoder, and audio-codec engines behind one interface.
 
@@ -438,7 +438,7 @@ The bigger picture the Walk Graph opens up — three directions we are actively 
 
 **Try it:** `pip install mstar-ai`, point it at a model with a placement config, and serve in one command (see the
 [quickstart](https://docs.m-star.org/quickstart)). The import package and the CLI are called `mstar`. We'd love your feedback: open a [GitHub issue](https://github.com/mstar-project/mstar/issues), or email
-[atindra@cs.stanford.edu](mailto:atindra@cs.stanford.edu). If there's a model you'd like to see supported,
+[info@m-star.org](mailto:info@m-star.org). If there's a model you'd like to see supported,
 tell us.
 
 M\* is open source. If you build on this work, please cite it:

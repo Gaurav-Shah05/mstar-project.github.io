@@ -7,7 +7,7 @@
   --radius: 12px;
 
   --font-head: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-body: Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-body: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
 
   --bg: #ffffff;
